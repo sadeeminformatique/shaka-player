@@ -82,7 +82,8 @@
   "overrides": {
     "karma": {
       "ua-parser-js": "github:joeyparrish/ua-parser-js#preview"
-    }
+    },
+    "cross-spawn": "7.1.1"
   },
   "shakaCustom": {
     "purposeOfDemoDeps": "These are the files from node_modules that need to be deployed with the demo app.",
